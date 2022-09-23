@@ -52,6 +52,7 @@ To set the rocket stars for a certain rocket of an elytra, combine a rocket with
 The relative position of the rocket to the elytra determines which trail will be modified.
 
 The positions to the left and right of the elytra modify the outer rockets of the elytra, while the positions below these modify the inner rockets of the elytra, in their corresponding sides. Other positions are not valid trail recipes.
+To remove the trail from a rocket, simply apply a rocket without stars to that position.
 
 Trail recipes have their own tab in [JEI](https://www.curseforge.com/minecraft/mc-mods/jei), so you don't need to remember the positions.
 
