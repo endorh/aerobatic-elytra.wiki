@@ -4,7 +4,7 @@ The server settings (only editable for authorized players (operators by default,
 
 ## Item Properties
 - Durability (of the Aerobatic Elytra item, which is used while flying, just like the vanilla Elytra)
-- Unbreakable, in case you want the Aerobatic Elytra to never break, only limiting its usage with fuel consumption
+- Unbreakable, in case you want the Aerobatic Elytra to not lose durability, only limiting its usage with fuel consumption
 
 ## Aerobatic Flight
 ### Tilt
