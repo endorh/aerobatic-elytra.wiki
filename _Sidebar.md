@@ -12,5 +12,5 @@
   * **[[Server Configuration]]**
   * **[[Datapack Configuration]]**
     * **[[Bundled Datapacks]]**
-* **[[Extension]]
+* **[[Extension]]**
   * **[[Adding Flight Modes]]**
