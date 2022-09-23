@@ -2,7 +2,7 @@
 * **[[Flying]]**
   * **[[Learn to fly]]**
 * **[[Progress]]**
-  * **[[Finding an Aerobatic Elytra]]**
+  * **[[Obtaining an Aerobatic Elytra]]**
   * **[[Upgrades]]**
 * **[[Customization]]**
   * **[[Trails]]**
