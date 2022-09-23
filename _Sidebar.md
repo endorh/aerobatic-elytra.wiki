@@ -1,6 +1,9 @@
 **[[Home]]**
 * **[[Flying]]**
   * **[[Learn to fly]]**
+* **[[Progress]]**
+  * **[[Finding an Aerobatic Elytra]]**
+  * **[[Upgrades]]**
 * **[[Customization]]**
   * **[[Trails]]**
   * **[[Dyes and Banners]]**
