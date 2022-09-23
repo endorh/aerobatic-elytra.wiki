@@ -48,7 +48,7 @@ The settings are also multiplied by the biome. Snow is ×1.2 times stronger, and
 - Rain strength (m/s²), which pushes players downwards (extra gravity)
 - Wind strength (m/s²), which pushes players in locally changing directions. Nearby players are affected by the same winds
 - Wind randomness (deg/s), which affects the maximum speed at which wind changes direction
-- Wind Angular Strength (deg/s), which affects turbulences, that rotate players in randomly in all axes.
+- Wind Angular Strength (deg/s), which affects turbulences, that rotate players randomly in all axes (also location based)
 
 ## Network
 Settings related to the server-side anti-cheat:
