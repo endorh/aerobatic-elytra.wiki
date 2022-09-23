@@ -1,8 +1,13 @@
 **[[Home]]**
 * **[[Flying]]**
-  * **[[Flying Tips]]**
-* **[[Trails]]**
-* **[[Dyes and Banners]]**
-* **[[Datapacks]]**
-  * **[[Bundled Datapacks]]**
-* **[[Adding Flight Modes]]**
+  * **[[Learn to fly]]**
+* **[[Customization]]**
+  * **[[Trails]]**
+  * **[[Dyes and Banners]]**
+* **[[Configuration]]**
+  * **[[Client Configuration]]**
+  * **[[Server Configuration]]**
+  * **[[Datapack Configuration]]**
+    * **[[Bundled Datapacks]]**
+* **[[Extension]]
+  * **[[Adding Flight Modes]]**
