@@ -1,6 +1,5 @@
 Aerobatic Elytras leave behind a short white trail for each of the 4 rockets attached to them.
-
-However, it is possible to customize each of this trails separately, by assigning to them a firework rocket with stars.
+However, it is possible to customize each of these trails separately, by assigning to them a firework rocket with stars.
 
 Since this is purely a cosmetic/vanity feature, the customized trails don't vanish over time nor require fuel/rocket stars/dye. Have fun with them.
 
