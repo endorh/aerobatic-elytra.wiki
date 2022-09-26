@@ -1,6 +1,6 @@
 Besides recipes, the Aerobatic Elytra mod exposes several extension points to datapacks.
 
-In order to promote these features, document them, and provide quick templates, this mod includes some example [[bundled datapacks|Bundled Datapacks]], which can be easily installed by server operators by using 2 commands, which are only available for operators:
+In order to promote these features, document them, and provide quick templates, this mod includes some example [[bundled datapacks|Bundled Datapacks]], which can be easily installed by using 2 commands, which are only available for operators:
 
 - `/aerobaticelytra datapack install <name>` installs the specified datapack in the server, by extracting its files from the mod jar and copying them into the `datapacks` folder of the server.
 - `/datapack enable <name>` which is the vanilla command to enable the now available datapack.
