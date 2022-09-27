@@ -5,4 +5,4 @@ The only things you need to do to start flying:
 
 This may be however [[changed by datapacks|Datapack-Configuration]], which may remove the crafting recipe and make Aerobatic Elytras occur naturally in the End, replacing some vanilla Elytras depending on luck and distance from the center island. Some datapacks may also make the Elytra require more upgrades to fly better or faster.
 
-After you've obtained an Aerobatic Elytra, you may also be interested in the existing [[customization options|Customization]]
+After you've obtained an Aerobatic Elytra, you may also be interested in the existing [[customization options|Customization]].
