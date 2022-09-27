@@ -1,8 +1,10 @@
 Welcome to the Aerobatic Elytra wiki!
 
 You may be interested in the following topics:
-- **[[Flying]]**
-- **[[Progress]]**
-- **[[Customization]]**
-- **[[Configuration]]**
-- **[[Extension]]**
+- **[[Flying]]** - Get in the air
+- **[[Progress]]** - Find yourself some wings
+- **[[Customization]]** - Make those wings prettier
+- **[[Configuration]]** - Tweak the wings
+- **[[Extension]]** - Add flight modes (if you're a mod developer)
+
+You may also find a small guide to help you [[learn to fly]] in the **[[Flying]]** category.
