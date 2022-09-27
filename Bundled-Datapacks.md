@@ -14,24 +14,24 @@ You can use the first command in single player worlds with cheats enabled to eas
 - [Underwater Aerobatic Flight Vision & Breathing](#underwater-aerobatic-flight-vision--breathing)
 
 ## Add Aerobatic Elytra to Curios Back Slot
-**Name**: `add_aerobatic_elytra_to_curios_back_slot` ([Source](github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/add_aerobatic_elytra_to_curios_back_slot))
+**Name**: `add_aerobatic_elytra_to_curios_back_slot` ([Source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/add_aerobatic_elytra_to_curios_back_slot))
 
 This bundled datapack doesn't really tweak any of the mod features, but it enables compatibility with the
 [Curios](https://www.curseforge.com/minecraft/mc-mods/curios) mod, allowing the Aerobatic Elytra to be equipped in the back Curios slot,
 simply by adding the Aerobatic Elytra to the corresponding tag.
 
 ## Add Trail Length Upgrade Recipe
-**Name**: `add_trail_length_upgrade_recipe` ([Source](github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/add_trail_length_upgrade_recipe))
+**Name**: `add_trail_length_upgrade_recipe` ([Source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/add_trail_length_upgrade_recipe))
 
 Adds upgrade recipes to increase and decrease the `Trail` ability in Aerobatic Elytras, which modifies the length of their trails.
 By default, this ability can't be modified without commands, and is always 1.
 
 This datapack showcases how to write
-[simple upgrade recipes](github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/add_trail_length_upgrade_recipe/data/aerobaticelytra/recipes/upgrade/aerobatic_elytra_trail_upgrade.json)
+[simple upgrade recipes](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/add_trail_length_upgrade_recipe/data/aerobaticelytra/recipes/upgrade/aerobatic_elytra_trail_upgrade.json)
 for existing abilities.
 
 ## Generate Aerobatic Elytra in End Ships
-**Name**: `generate_aerobatic_elytra_in_end_ships` ([Source](github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/generate_aerobatic_elytra_in_end_ships))
+**Name**: `generate_aerobatic_elytra_in_end_ships` ([Source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/generate_aerobatic_elytra_in_end_ships))
 
 Replaces the generated vanilla Elytra from End Ships with Aerobatic Elytras, by
 [modifying the loot table](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/generate_aerobatic_elytra_in_end_ships/data/aerobaticelytra/loot_tables/end_ship_elytra.json)
@@ -42,7 +42,7 @@ It doesn't however remove the existing crafting recipe for the Aerobatic Elytra,
 This example datapack makes Aerobatic Elytras only start to generate at 2000+ blocks from the End center with a 25% chance, and with a 70% at 4000+ blocks, but you may easily change the loot table yourself to your liking. It's possible to give different abilities to the generated Elytras, in order to make the abilities depend on luck as well.
 
 ## Nerf Aerobatic Elytra with Upgrades
-**Name**: `nerf_aerobatic_elytra_with_upgrades` ([Source](github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades))
+**Name**: `nerf_aerobatic_elytra_with_upgrades` ([Source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades))
 
 This datapack is an example of how you could nerf the Aerobatic Elytra item by making it less powerful by default and adding upgrade recipes to incrementally improve it, in order to be integrated in the progression system of a modpack.
 
@@ -50,12 +50,12 @@ The developer of this mod is not a personal fan of this kind of grind-to-upgrade
 
 The changes made by this datapack are:
 - Reduce default Max Fuel to 40, Speed to 0.8 and Lift to 0 for crafted Elytras (by
-[replacing the recipe](github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/aerobatic_elytra_crafting.json))
-- Add [recipe](github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/upgrade/aerobatic_elytra_max_fuel_upgrade.json) to increase `Max Fuel` by 20 up to 512 using Shulker Shells
-- Add [recipe](github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/upgrade/aerobatic_elytra_lift_upgrade.json) to increase `Lift` by 0.1 up to 0.6 using Phantom Membrane
-- Add [recipe](github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/upgrade/aerobatic_elytra_speed_upgrade.json) to increase `Speed` by 0.1 up to 1 using Blaze Powder
-- Add [recipe](github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/upgrade/aerobatic_elytra_aquatic_upgrade.json) to increase `Aquatic` (underwater flight ease) by 0.1 starting at 0.6 up to 1 using Hearts of the Sea
-- [Add an overpowered elytra to the creative inventory](github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/aerobatic_elytra_creative_tab_ability_sets.json) so it's easier to simply start flying for creative players
+[replacing the recipe](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/aerobatic_elytra_crafting.json))
+- Add [recipe](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/upgrade/aerobatic_elytra_max_fuel_upgrade.json) to increase `Max Fuel` by 20 up to 512 using Shulker Shells
+- Add [recipe](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/upgrade/aerobatic_elytra_lift_upgrade.json) to increase `Lift` by 0.1 up to 0.6 using Phantom Membrane
+- Add [recipe](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/upgrade/aerobatic_elytra_speed_upgrade.json) to increase `Speed` by 0.1 up to 1 using Blaze Powder
+- Add [recipe](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/upgrade/aerobatic_elytra_aquatic_upgrade.json) to increase `Aquatic` (underwater flight ease) by 0.1 starting at 0.6 up to 1 using Hearts of the Sea
+- [Add an overpowered elytra to the creative inventory](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/aerobatic_elytra_creative_tab_ability_sets.json) so it's easier to simply start flying for creative players
 
 You're not restrained to making the upgrades linear, as you can use almost any math expression to compute the new values from the current abilities of the elytra.
 You may also create upgrades that trade one ability for another, or straight downgrades.
@@ -63,19 +63,19 @@ You may also create upgrades that trade one ability for another, or straight dow
 This datapack doesn't account for the previous datapack generating Aerobatic Elytras in End Ships, but you may easily tweak that one so the generated Elytras have balanced abilities.
 
 ## Remove Aerobatic Elytra Recipe
-**Name**: `remove_aerobatic_elytra_recipe` ([Source](github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/remove_aerobatic_elytra_recipe))
+**Name**: `remove_aerobatic_elytra_recipe` ([Source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/remove_aerobatic_elytra_recipe))
 
 Simply removes the ability to craft an Aerobatic Elytra from a vanilla Elytra, by
-[replacing the default recipe with an invalid recipe](github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/remove_aerobatic_elytra_recipe/data/aerobaticelytra/recipes/aerobatic_elytra_crafting.json).
+[replacing the default recipe with an invalid recipe](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/remove_aerobatic_elytra_recipe/data/aerobaticelytra/recipes/aerobatic_elytra_crafting.json).
 
 ## Underwater Aerobatic Flight Vision & Breathing
-**Name**: `underwater_aerobatic_flight_vision_n_breathing` ([Source](github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/underwater_aerobatic_flight_vision_n_breathing))
+**Name**: `underwater_aerobatic_flight_vision_n_breathing` ([Source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/underwater_aerobatic_flight_vision_n_breathing))
 
 Creates two Effect Abilities for Aerobatic Elytras, one granting flight vision and the other water breathing, to players flying aerobatically while submerged in water. It also adds two upgrade recipes, in order to add this ability to Elytras that lack it.
 
 This datapack serves as an example of how to
-[create your own effect abilities](github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/underwater_aerobatic_flight_vision_n_breathing/data/aerobaticelytra/aerobatic-elytra-abilities/underwater_breathing.json),
+[create your own effect abilities](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/underwater_aerobatic_flight_vision_n_breathing/data/aerobaticelytra/aerobatic-elytra-abilities/underwater_breathing.json),
 as well as
-[upgrade recipes](github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/underwater_aerobatic_flight_vision_n_breathing/data/aerobaticelytra/recipes/upgrade/aerobatic_elytra_underwater_breathing_upgrade.json) and
-[localization](github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/underwater_aerobatic_flight_vision_n_breathing/assets/aerobaticelytra/lang/en_us.json)
+[upgrade recipes](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/underwater_aerobatic_flight_vision_n_breathing/data/aerobaticelytra/recipes/upgrade/aerobatic_elytra_underwater_breathing_upgrade.json) and
+[localization](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/underwater_aerobatic_flight_vision_n_breathing/assets/aerobaticelytra/lang/en_us.json)
 for them.
