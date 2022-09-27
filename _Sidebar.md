@@ -5,8 +5,8 @@
   * **[[Obtaining an Aerobatic Elytra]]**
   * **[[Abilities and Upgrades]]**
 * **[[Customization]]**
-  * **[[Trails]]**
   * **[[Dyes and Banners]]**
+  * **[[Trails]]**
 * **[[Configuration]]**
   * **[[Client Configuration]]**
   * **[[Server Configuration]]**
