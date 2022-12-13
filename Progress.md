@@ -1,4 +1,4 @@
-The Aerobatic Elytra mod has a small progression gameplay by default.
+The Aerobatic Elytra mod has a small progression gameplay by design.
 The only things you need to do to start flying:
 - [[Craft (or find) an Aerobatic Elytra|Obtaining-an-Aerobatic-Elytra]], which usually requires either getting an Elytra, or finding an End City
 - [[Refuel it, and maybe increase its fuel capacity|Abilities-and-Upgrades]]
