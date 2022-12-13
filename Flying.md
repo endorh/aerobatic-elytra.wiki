@@ -14,7 +14,7 @@ The flight physics of this mod are simple:
 - You can brake by sneaking, which increases your friction and *reduces your lift* (I lied, it *magically* increases your gravity to make landing easier for inexperienced players, but you don't need to know that)
 
 There are also a few quirks.
-- To make lift sufficient for flight at speeds of magnitudes the game (and players) can handle, a *magical* gravity reduction is applied while you flight
+- To make lift sufficient for flight at speeds of magnitudes the game (and players) can handle, a *magical* gravity reduction is applied while you fly
 - You can fly underwater, with more friction and being able to slightly rotate immediately (without having to move)
 - The gravity reduction and friction depend on your thrust, in order to make motorless flight easier to maintain (not much)
 - The lack of realistic friction physics means you can actually fall sideways if you lose speed and you have enough roll, just as a paper sheet
