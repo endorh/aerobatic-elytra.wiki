@@ -25,7 +25,7 @@ Other mods can register their own abilities. For example, the [Aerobatic Elytra 
 The default way to modify Aerobatic Elytra abilities is through the so called Upgrade Recipes, which have their own tab in [JEI](https://www.curseforge.com/minecraft/mc-mods/jei).
 
 Upgrade recipes consist of a single ingredient, which is merged with the Elytra.
-Unlike regular recipes, when you apply an upgrade recipe, if multiple recipes apply to the ingredient, all of them are applied in sequences.
+Unlike regular recipes, when you apply an upgrade recipe, if multiple recipes apply to the ingredient, all of them are applied in succession.
 
 Upgrade Recipes are applied by holding the Elytra in your offhand and using the ingredient item in the air while sneaking.
 This allows you to apply the recipe multiple times by using a full stack at a time (for example, when refueling).
