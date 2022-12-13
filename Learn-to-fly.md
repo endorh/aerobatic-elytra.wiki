@@ -79,7 +79,7 @@ You will need to reach a minimum speed to keep flying.
 
 Taking off from plain ground is possible, but may require you to jump and initiate flight a few times to gain enough propulsion. Taking off after jumping from somewhere high is easier, as you have more time to accelerate after jumping.
 
-The best advise to learn to take off from plain ground is: just keep moving forward and double jumping, and after 1 or 2 jumps you should be flying.
+The best advice to learn to take off from plain ground is to just keep moving forward and double jumping. After 1 or 2 jumps you should be flying.
 Once you're flying at max thrust, you may release the forward key, but it's not necessary.
 
 You should not move your mouse while taking off, at least while learning, as it'll probably make things harder. Just aim where you want to flight and take off.
@@ -103,4 +103,4 @@ It is only when you crash against a wall that your damage is proportional to you
 
 Depending on the server configuration, the aerobatic elytra will reset your damage in the same way, but the speed required to reset the damage may be more lenient. If you are braking as you crash, the braking will also slightly reduce your damage.
 
-The safest way to land is approaching the surface with an inclination below 30° and start braking (by sneaking) when you're around 3-5 blocks above the ground.
+The safest way to land is approaching the surface with an inclination smaller than 30° and start braking (by sneaking) when you're around 3-5 blocks above the ground.
