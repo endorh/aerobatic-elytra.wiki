@@ -12,4 +12,8 @@ By default, Aerobatic Elytras are not generated anywhere in the world.
 
 However, the mod exposes a new loot table (oddly enough not exposed by vanilla Minecraft), which allows datapacks/modpacks to replace the Elytras found at End Ships (with luck involved). The mod also exposes a new loot function that makes it possible to make the Elytras appear more frequently near/far from the center of the End.
 
-One of the [[bundled datapacks|Bundled Datapacks]] offers this feature, so it's very easy to set up in a server with just two commands.
+One of the [[bundled datapacks|Bundled Datapacks]] offers this feature, so it's very easy to set up in a server with just two commands:
+- `/aerobaticelytra datapack install generate_aerobatic_elytra_in_end_ships` will extract the datapack from the mod jar and copy it to the server's `datapacks` folder
+- `/datapack enable generate_aerobatic_elytra_in_end_ships` is the vanilla command to enable the newly available datapack
+
+These commands can only be used by operators.
