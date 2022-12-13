@@ -31,10 +31,14 @@ Upgrade Recipes are applied by holding the Elytra in your offhand and using the 
 This allows you to apply the recipe multiple times by using a full stack at a time (for example, when refueling).
 The recipe won't consume more items if they don't modify the result, so you don't need to split your stack exactly to not waste rockets when refuelling.
 
+***
+
 Upgrade recipes may have more complex requirements than regular recipes, using NBT predicates that allow, for example, to have different recipes depending on the firework rockets' duration.
 
 Instead of having item results, upgrade recipes only modify the abilities of the upgraded Elytra, and they can do so applying arbitrary math expressions to the current abilities of the Elytra.
 
 Both ingredient predicates and ability modifications are displayed in the JEI tab for each recipe if you hover the controls of the recipe.
+
+***
 
 Additionally, to enable automation of upgrades, all upgrade recipes can also be performed in a crafting table, by placing the upgrade above the elytra. This enables other mods providing auto-crafting in different ways to upgrade Elytras, or automatically recharge fuel, although this can be disabled through datapacks.
