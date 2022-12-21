@@ -93,6 +93,11 @@ The mod also adds a few loot conditions, which may be used in the above loot tab
 - `aerobaticelytra:submerged` true when the loot context entity is submerged (eye level is inside) in a fluid
   - `fluid` fluid ID
 
+### Loot functions
+In order to set abilities of elytras generated with loot tables, the mod also introduces an `aerobaticelytra:set_abilities` loot function, which takes as arguments any ability name mapped to its value.
+
+For example, this function is used in the [bundled datapack](https://github.com/endorh/aerobatic-elytra/wiki/Bundled-Datapacks#generate-aerobatic-elytra-in-end-ships) that generates Aerobatic Elytras on end ships, in its [`end_ship_elytra.json`](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/generate_aerobatic_elytra_in_end_ships/data/aerobaticelytra/loot_tables/end_ship_elytra.json#L76) loot table.
+
 ## Abilities
 Datapacks may also define their own Aerobatic Elytra Effect Abilities, configuring their default value, display name and color, and being able to define conditional potion effects granted by Elytras with the ability.
 
