@@ -26,7 +26,7 @@ This combined with [Aerobatic Elytra Jetpack](https://www.curseforge.com/minecra
 (It's not a bug if I call it an easter egg)
 
 ## [Caelus](https://www.curseforge.com/minecraft/mc-mods/caelus)
-Caelus is required to be able to fly with Curios.
+Caelus is required to be able to fly with Curios, but it's not required to use this mod.
 
 ## [Colytra](https://www.curseforge.com/minecraft/mc-mods/colytra)
 If Colytra is installed, you'll also be able to combine a chestplate with an Aerobatic Elytra, allowing you to fly aerobatically.
