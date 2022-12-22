@@ -5,6 +5,7 @@ You may be interested in the following topics:
 - **[[Progress]]** - Find yourself some wings
 - **[[Customization]]** - Make those wings prettier
 - **[[Configuration]]** - Tweak the wings
+- **[[Compatibility]]** - Use with other mods
 - **[[Extension]]** - Add flight modes (if you're a mod developer)
 
 You may also find a small guide to help you [[learn to fly]] in the **[[Flying]]** category.
