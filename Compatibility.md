@@ -1,4 +1,4 @@
-Aerobatic Elytra should be compatible with most other mods, as all the changes it introduces to the game are tied to a new item.
+Aerobatic Elytra should be compatible with most other mods, as all the changes it introduces to the game are tied to its own item.
 In addition, Aerobatic Elytra supports special compatibility features with a few mods, which are described in this page.
 
 - [**JEI**](#jei)
