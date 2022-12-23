@@ -10,6 +10,7 @@ The following abilities are defined by the mod:
 - **Lift**: Makes it easier to maintain altitude and stability while flying
 - **Aquatic**: Enables underwater flight
 - **Trail**: Increases trail length (cosmetic)
+- **Rocketless**: Hides the rockets from the elytra model (cosmetic)
 
 ### Effect abilities
 Datapacks may create their own abilities, which can provide arbitrary potion effects to players with the Elytra, when certain loot conditions are satisfied.
