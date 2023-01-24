@@ -37,7 +37,7 @@ Datapacks may create their own abilities, which can provide arbitrary potion eff
 
 One of the [[bundled datapacks|Bundled Datapacks]] provides two example effect abilities, granting players that fly underwater temporary water breathing or night vision, as long as they're using the Elytra. The datapack also includes upgrade recipes to add said abilities to already existing Elytras.
 
-You may easily install this datapack with just two commands.
+You may easily install this datapack with just two commands (see [[bundled datapacks|Bundled Datapacks]]).
 
 ### Mod abilities
 Other mods can register their own abilities. For example, the [Aerobatic Elytra Jetpack](https://www.curseforge.com/minecraft/mc-mods/aerobatic-elytra-jetpack) mod, provides `Jetpack`, `Hover`, `Hover Mining` abilities, as well as several abilities related to jetpack dashes.
