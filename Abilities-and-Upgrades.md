@@ -79,10 +79,16 @@ For recipes that toggle some ability between 0 and 1, the recipe won't consume m
 Upgrade recipes may have more complex requirements than regular recipes, using NBT predicates that allow, for example, to have different recipes depending on a Firework Rocket's flight duration.
 You can see the exact requirements for an upgrade recipe by hovering the `+` symbol of the recipe in its JEI tab.
 
+> **More**:
+> Upgrade recipes use LazuLib's [NBT predicates](https://github.com/endorh/lazulib/wiki/NBT-Predicate), which can be pretty complex, and have their own documentation.
+
 ![Upgrade Recipe NBT predicates](https://github.com/endorh/aerobatic-elytra/blob/docs/wiki/images/jei_upgrades_nbt_predicates.png?raw=true)
 
 Instead of having item results, upgrade recipes only modify the abilities of the upgraded Elytra, and they can do so applying arbitrary math expressions to the current abilities of the Elytra.
 The exact definition of an upgrade recipe can be seen by hovering the `→` symbol of the recipe in its JEI tab.
+
+> **More**:
+> Upgrade recipes use LazuLib's [Unicode Math expressions](https://github.com/endorh/lazulib/wiki/Math-Parser), which can also be pretty complex and have their own documentation.
 
 ![Upgrade Recipe Expression](https://github.com/endorh/aerobatic-elytra/blob/docs/wiki/images/jei_upgrades_recipe_expression.png?raw=true)
 
