@@ -189,3 +189,6 @@ After you're able to get your flight mode working, you may also be interested in
 to animate how the wings move in your flight mode
 - Adding sounds to your flight mode
 - [Adding a configuration menu](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/java/endorh/aerobaticelytra/common/config/Config.java) for users to tweak your flight mode, using the [Simple Config](https://github.com/endorh/simple-config) API
+
+> **Note**:
+> When (or if) this mode is ported to Fabric, major breaking changes will be made to the whole mod.
