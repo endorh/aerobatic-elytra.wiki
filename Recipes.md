@@ -1,4 +1,4 @@
-This mod adds a many recipes to tweak Aerobatic Elytras.
+Besides the recipe to craft an Aerobatic Elytra (see [[Obtaining an Aerobatic Elytra]]), this mod adds a many recipes to tweak Aerobatic Elytras.
 
 > **Note**:
 > All recipes from this mod play well with NBT. For example, dyeing an Elytra will keep all of its enchantments/fuel/ability/custom NBT untouched.
