@@ -57,7 +57,7 @@ The changes made by this datapack are:
 - Add [recipe](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/upgrade/aerobatic_elytra_aquatic_upgrade.json) to increase `Aquatic` (underwater flight ease) by 0.1 starting at 0.6 up to 1 using Hearts of the Sea
 - [Add an overpowered elytra to the creative inventory](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/aerobatic_elytra_creative_tab_ability_sets.json) so it's easier to simply start flying for creative players
 
-You're not restrained to making the upgrades linear, as you can use almost any math expression to compute the new values from the current abilities of the elytra.
+You're not restrained to making the upgrades linear, as you can use almost any math expression (see LazuLib's [Unicode Math expressions](https://github.com/endorh/lazulib/wiki/Math-Parser)) to compute the new values from the current abilities of the elytra.
 You may also create upgrades that trade one ability for another, or straight downgrades.
 
 This datapack doesn't account for the previous datapack generating Aerobatic Elytras in End Ships, but you may easily tweak that one so the generated Elytras have balanced abilities.
