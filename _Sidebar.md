@@ -3,6 +3,7 @@
   * **[[Learn to fly]]**
 * **[[Progress]]**
   * **[[Obtaining an Aerobatic Elytra]]**
+  * **[[Recipes]]**
   * **[[Abilities and Upgrades]]**
 * **[[Customization]]**
   * **[[Dyes and Banners]]**
