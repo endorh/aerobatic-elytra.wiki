@@ -25,7 +25,7 @@ The JSON spec for upgrade recipes contains two attributes:
   - `expression` mathematical expression to compute the new value
 
 ### Ability NBT inheriting Shaped Recipe
-Derived from LazuLib's NBT inheriting shaped recipe, also preserving Aerobatic Elytra abilities in addition to NBT data.
+Derived from LazuLib's [NBT inheriting shaped recipe](https://github.com/endorh/lazulib/wiki/NBT-Inheriting-Shaped-Recipe), also preserving Aerobatic Elytra abilities in addition to NBT data.
 
 It's like a regular shaped recipe, extended with the option to inherit NBT data and Elytra abilities from certain marked source ingredients.
 
