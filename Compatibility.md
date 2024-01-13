@@ -17,7 +17,12 @@ When using the *Uses* and *Recipes* actions on an existing Aerobatic Elytra, rec
 ## [Curios](https://www.curseforge.com/minecraft/mc-mods/curios)
 You can fly aerobatically if you equip an Aerobatic Elytra in a Curios slot, but only if [Caelus](https://www.curseforge.com/minecraft/mc-mods/caelus) is also loaded, which rewrites the hardcoded logic behind players being able to fly with elytra.
 
-By default, an Aerobatic Elytra cannot be added to any Curios slot, but a [bundled datapack](https://github.com/endorh/aerobatic-elytra/wiki/Bundled-Datapacks#add-aerobatic-elytra-to-curios-back-slot) is included to easily allow it to be worn on Curios' back slot.
+By default, an Aerobatic Elytra cannot be added to any Curios slot, but a [bundled datapack](https://github.com/endorh/aerobatic-elytra/wiki/Bundled-Datapacks#add-aerobatic-elytra-to-curios-back-slot) is included to easily allow it to be worn on Curios' back slot. This datapack can easily be
+enabled in a server by an operator with the following commands:
+```
+/aerobaticelytra datapack install "Add aerobatic elytra to Curios back slot"
+/datapack enable "file/aerobaticelytra - Add aerobatic elytra to Curios back slot"
+```
 
 It's currently not possible to use Curios' cosmetic hide option to hide an Aerobatic Elytra worn on a Curios slot.
 
