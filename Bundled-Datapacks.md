@@ -3,6 +3,8 @@ The Aerobatic Elytra mod supports some [[configuration through datapacks|Datapac
 - `/aerobaticelytra datapack install <name>` installs the specified datapack in the server, by extracting its files from the mod jar and copying them into the `datapacks` folder of the server.
 - `/datapack enable <name>` which is the vanilla command to enable the now available datapack.
 
+The exact `<name>` used by each command varies slightly. See the *Quick installation* blocks below for actual examples.
+
 You can use the first command in single player worlds with cheats enabled to easily get yourself a local copy of these datapacks, or directly browse their [source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks).
 
 # Bundled Datapacks
@@ -15,6 +17,13 @@ You can use the first command in single player worlds with cheats enabled to eas
 
 ## Add Aerobatic Elytra to Curios Back Slot
 > **Name**: `add_aerobatic_elytra_to_curios_back_slot` ([Source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/add_aerobatic_elytra_to_curios_back_slot))
+<details><summary>Quick installation</summary>
+
+```
+/aerobaticelytra datapack install "Add aerobatic elytra to Curios back slot"
+/datapack enable "file/aerobaticelytra - Add aerobatic elytra to Curios back slot"
+```
+</details>
 
 This bundled datapack doesn't really tweak any of the mod features, but it enables compatibility with the
 [Curios](https://www.curseforge.com/minecraft/mc-mods/curios) mod, allowing the Aerobatic Elytra to be equipped in the back Curios slot,
@@ -22,6 +31,13 @@ simply by adding the Aerobatic Elytra to the corresponding tag.
 
 ## Add Trail Length Upgrade Recipe
 > **Name**: `add_trail_length_upgrade_recipe` ([Source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/add_trail_length_upgrade_recipe))
+<details><summary>Quick installation</summary>
+
+```
+/aerobaticelytra datapack install "Add trail length upgrade recipe"
+/datapack enable "file/aerobaticelytra - Add trail length upgrade recipe"
+```
+</details>
 
 Adds upgrade recipes to increase and decrease the `Trail` ability in Aerobatic Elytras, which modifies the length of their trails.
 By default, this ability can't be modified without commands, and is always 1.
@@ -32,6 +48,13 @@ for existing abilities.
 
 ## Generate Aerobatic Elytra in End Ships
 > **Name**: `generate_aerobatic_elytra_in_end_ships` ([Source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/generate_aerobatic_elytra_in_end_ships))
+<details><summary>Quick installation</summary>
+
+```
+/aerobaticelytra datapack install "Generate aerobatic elytra in End ships"
+/datapack enable "file/aerobaticelytra - Generate aerobatic elytra in End ships"
+```
+</details>
 
 Replaces the generated vanilla Elytra from End Ships with Aerobatic Elytras, by
 [modifying the loot table](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/generate_aerobatic_elytra_in_end_ships/data/aerobaticelytra/loot_tables/end_ship_elytra.json)
@@ -43,6 +66,13 @@ This example datapack makes Aerobatic Elytras only start to generate at 2000+ bl
 
 ## Nerf Aerobatic Elytra with Upgrades
 > **Name**: `nerf_aerobatic_elytra_with_upgrades` ([Source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades))
+<details><summary>Quick installation</summary>
+
+```
+/aerobaticelytra datapack install "Nerf aerobatic elytra with upgrades"
+/datapack enable "file/aerobaticelytra - Nerf aerobatic elytra with upgrades"
+```
+</details>
 
 This datapack is an example of how you could nerf the Aerobatic Elytra item by making it less powerful by default and adding upgrade recipes to incrementally improve it, in order to be integrated in the progression system of a modpack.
 
@@ -64,12 +94,26 @@ This datapack doesn't account for the previous datapack generating Aerobatic Ely
 
 ## Remove Aerobatic Elytra Recipe
 > **Name**: `remove_aerobatic_elytra_recipe` ([Source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/remove_aerobatic_elytra_recipe))
+<details><summary>Quick installation</summary>
+
+```
+/aerobaticelytra datapack install "Remove aerobatic elytra recipe"
+/datapack enable "file/aerobaticelytra - Remove aerobatic elytra recipe"
+```
+</details>
 
 Simply removes the ability to craft an Aerobatic Elytra from a vanilla Elytra, by
 [replacing the default recipe with an invalid recipe](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/remove_aerobatic_elytra_recipe/data/aerobaticelytra/recipes/aerobatic_elytra_crafting.json).
 
 ## Underwater Aerobatic Flight Vision & Breathing
 > **Name**: `underwater_aerobatic_flight_vision_n_breathing` ([Source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/underwater_aerobatic_flight_vision_n_breathing))
+<details><summary>Quick installation</summary>
+
+```
+/aerobaticelytra datapack install "Underwater aerobatic flight vision & breathing"
+/datapack enable "file/aerobaticelytra - Underwater aerobatic flight vision & breathing"
+```
+</details>
 
 Creates two Effect Abilities for Aerobatic Elytras, one granting flight vision and the other water breathing, to players flying aerobatically while submerged in water. It also adds two upgrade recipes, in order to add this ability to Elytras that lack it.
 
