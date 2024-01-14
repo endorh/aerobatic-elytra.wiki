@@ -7,7 +7,8 @@ In order to promote these features, document them, and provide quick templates, 
 
 You can use the first command in single player worlds with cheats enabled to easily get yourself a local copy of these datapacks, or directly browse their [source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks).
 
-All bundled datapacks are covered more in the [[respective page|Bundled Datapacks]].
+> [!TIP]
+> All bundled datapacks are covered more in the [[respective page|Bundled Datapacks]].
 
 # Datapack Extension Points
 ## Recipes
