@@ -1,12 +1,14 @@
 Aerobatic Elytras leave behind a short white trail for each of the 4 rockets attached to them.
 However, it is possible to customize each of these trails separately, by assigning to them a firework rocket with stars.
 
-Since this is purely a cosmetic/vanity feature, the customized trails don't vanish over time nor require fuel/rocket stars/dye. Have fun with them.
+> [!TIP]
+> Since this is purely a cosmetic/vanity feature, the customized trails don't vanish over time nor require fuel/rocket stars/dye. Have fun with them.
 
 ## Trail mechanics
 Trails are created by spawning trail particles behind the player. These particles fall to the ground very slowly, and also have some speed as a result of being propelled from the rockets. They vanish over time, depending on length of your trail effects.
 
-The default trail is white, small and very short. It's basically not a trail, but rather similar smoke particles to those left by firework rockets when they fly.
+> [!NOTE]
+> The default trail is white, small and very short. It's basically not a trail, but rather similar smoke particles to those left by firework rockets when they fly.
 
 Trail effects are derived from the rocket stars set for each rocket of the elytra.
 If a rocket has multiple rocket stars, their trail particles will have the effect of a random star each.
@@ -52,9 +54,12 @@ To set the rocket stars for a certain rocket of an elytra, combine a rocket with
 The relative position of the rocket to the elytra determines which trail will be modified.
 
 The positions to the left and right of the elytra modify the outer rockets of the elytra, while the positions below these modify the inner rockets of the elytra, in their corresponding sides. Other positions are not valid trail recipes.
-To remove the trail from a rocket, simply apply a rocket without stars to that position.
 
-Trail recipes have their own tab in [JEI](https://www.curseforge.com/minecraft/mc-mods/jei), so you don't need to remember the positions.
+> [!TIP]
+> To remove the trail from a rocket, simply apply a rocket without stars to that position.
+
+> [!NOTE]
+> Trail recipes have their own tab in [JEI](https://www.curseforge.com/minecraft/mc-mods/jei), so you don't need to remember the positions.
 
 ## Technical Details and Known Limitations
 Due to the player's speed while flying, multiple trail particles need to be spawned for every tick in order to make the trail look continuous.
