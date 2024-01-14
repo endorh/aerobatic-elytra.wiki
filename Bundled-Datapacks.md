@@ -3,7 +3,8 @@ The Aerobatic Elytra mod supports some [[configuration through datapacks|Datapac
 - `/aerobaticelytra datapack install <name>` installs the specified datapack in the server, by extracting its files from the mod jar and copying them into the `datapacks` folder of the server.
 - `/datapack enable <name>` which is the vanilla command to enable the now available datapack.
 
-The exact `<name>` used by each command varies slightly. See the *Quick installation* blocks below for actual examples.
+> [!NOTE]
+> The exact `<name>` used by each command varies slightly. See the *Quick installation* blocks below for actual examples.
 
 You can use the first command in single player worlds with cheats enabled to easily get yourself a local copy of these datapacks, or directly browse their [source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks).
 
@@ -59,10 +60,15 @@ for existing abilities.
 Replaces the generated vanilla Elytra from End Ships with Aerobatic Elytras, by
 [modifying the loot table](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/generate_aerobatic_elytra_in_end_ships/data/aerobaticelytra/loot_tables/end_ship_elytra.json)
 exposed by the mod.
-It doesn't however remove the existing crafting recipe for the Aerobatic Elytra, but there's
+
+> [!NOTE]
+> This datapack doesn't remove the existing crafting recipe for the Aerobatic Elytra, but there's
 [another bundled datapack](#remove-aerobatic-elytra-recipe-source) for that.
 
-This example datapack makes Aerobatic Elytras only start to generate at 2000+ blocks from the End center with a 25% chance, and with a 70% at 4000+ blocks, but you may easily change the loot table yourself to your liking. It's possible to give different abilities to the generated Elytras, in order to make the abilities depend on luck as well.
+This example datapack makes Aerobatic Elytras only start to generate at 2000+ blocks from the End center with a 25% chance, and with a 70% at 4000+ blocks, but you may easily change the loot table yourself to your liking.
+
+> [!TIP]
+> It's possible to give different abilities to the generated Elytras (works like any regular loot table), in order to make the abilities depend on luck as well.
 
 ## Nerf Aerobatic Elytra with Upgrades
 > **Name**: `nerf_aerobatic_elytra_with_upgrades` ([Source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades))
@@ -87,10 +93,12 @@ The changes made by this datapack are:
 - Add [recipe](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/upgrade/aerobatic_elytra_aquatic_upgrade.json) to increase `Aquatic` (underwater flight ease) by 0.1 starting at 0.6 up to 1 using Hearts of the Sea
 - [Add an overpowered elytra to the creative inventory](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/resources/data/aerobaticelytra/datapacks/nerf_aerobatic_elytra_with_upgrades/data/aerobaticelytra/recipes/aerobatic_elytra_creative_tab_ability_sets.json) so it's easier to simply start flying for creative players
 
-You're not restrained to making the upgrades linear, as you can use almost any math expression (see LazuLib's [Unicode Math expressions](https://github.com/endorh/lazulib/wiki/Math-Parser)) to compute the new values from the current abilities of the elytra.
-You may also create upgrades that trade one ability for another, or straight downgrades.
+> [!TIP]
+> You're not restrained to making the upgrades linear, as you can use almost any math expression (see LazuLib's [Unicode Math expressions](https://github.com/endorh/lazulib/wiki/Math-Parser)) to compute the new values from the current abilities of the elytra.
+> You may also create upgrades that trade one ability for another, or straight downgrades.
 
-This datapack doesn't account for the previous datapack generating Aerobatic Elytras in End Ships, but you may easily tweak that one so the generated Elytras have balanced abilities.
+> [!NOTE]
+> This datapack doesn't account for the previous datapack generating Aerobatic Elytras in End Ships, but you may easily tweak that one so the generated Elytras have balanced abilities.
 
 ## Remove Aerobatic Elytra Recipe
 > **Name**: `remove_aerobatic_elytra_recipe` ([Source](https://github.com/endorh/aerobatic-elytra/tree/1.19/src/main/resources/data/aerobaticelytra/datapacks/remove_aerobatic_elytra_recipe))
