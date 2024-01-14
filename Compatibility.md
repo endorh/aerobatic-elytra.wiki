@@ -24,7 +24,8 @@ enabled in a server by an operator with the following commands:
 /datapack enable "file/aerobaticelytra - Add aerobatic elytra to Curios back slot"
 ```
 
-It's currently not possible to use Curios' cosmetic hide option to hide an Aerobatic Elytra worn on a Curios slot.
+> [!NOTE]
+> It's currently not possible to use Curios' cosmetic hide option to hide an Aerobatic Elytra worn on a Curios slot.
 
 > [!TIP]
 > Also, maybe something happens if you manage to wear both an Aerobatic Elytra and a vanilla Elytra at the same time.
@@ -32,7 +33,7 @@ It's currently not possible to use Curios' cosmetic hide option to hide an Aerob
 > (It's not a bug if I call it an easter egg)
 
 ## [Caelus](https://www.curseforge.com/minecraft/mc-mods/caelus)
-Caelus is required to be able to fly with Curios, but it's not required to use this mod.
+Caelus is required to be able to fly with Curios, but it's not required otherwise.
 
 ## [Colytra](https://www.curseforge.com/minecraft/mc-mods/colytra)
 If Colytra is installed, you'll also be able to combine a chestplate with an Aerobatic Elytra, allowing you to fly aerobatically.
