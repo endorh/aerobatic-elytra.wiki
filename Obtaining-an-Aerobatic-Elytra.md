@@ -16,4 +16,5 @@ One of the [[bundled datapacks|Bundled Datapacks]] offers this feature, so it's 
 - `/aerobaticelytra datapack install generate_aerobatic_elytra_in_end_ships` will extract the datapack from the mod jar and copy it to the server's `datapacks` folder
 - `/datapack enable generate_aerobatic_elytra_in_end_ships` is the vanilla command to enable the newly available datapack
 
-These commands can only be used by operators or single player cheats.
+> [!NOTE]
+> These commands can only be used by operators or single player cheats.
