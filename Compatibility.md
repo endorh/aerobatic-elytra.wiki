@@ -26,9 +26,10 @@ enabled in a server by an operator with the following commands:
 
 It's currently not possible to use Curios' cosmetic hide option to hide an Aerobatic Elytra worn on a Curios slot.
 
-Also, maybe something happens if you manage to wear both an Aerobatic Elytra and a vanilla Elytra at the same time.
-This combined with [Aerobatic Elytra Jetpack](https://www.curseforge.com/minecraft/mc-mods/aerobatic-elytra-jetpack) can be quite funny.
-(It's not a bug if I call it an easter egg)
+> [!TIP]
+> Also, maybe something happens if you manage to wear both an Aerobatic Elytra and a vanilla Elytra at the same time.
+> This combined with [Aerobatic Elytra Jetpack](https://www.curseforge.com/minecraft/mc-mods/aerobatic-elytra-jetpack) can be quite funny.
+> (It's not a bug if I call it an easter egg)
 
 ## [Caelus](https://www.curseforge.com/minecraft/mc-mods/caelus)
 Caelus is required to be able to fly with Curios, but it's not required to use this mod.
@@ -36,7 +37,11 @@ Caelus is required to be able to fly with Curios, but it's not required to use t
 ## [Colytra](https://www.curseforge.com/minecraft/mc-mods/colytra)
 If Colytra is installed, you'll also be able to combine a chestplate with an Aerobatic Elytra, allowing you to fly aerobatically.
 
-This only works completely on Minecraft 1.16. On Minecraft 1.17 wearing a Colytra with an attached Aerobatic Elytra will result in your player model wearing both vanilla elytra wings and Aerobatic Elytra wings, although you may consider this a feature if you want.
+> [!IMPORTANT]
+> This feature only works completely on Minecraft 1.16.
+> On Minecraft 1.17+, wearing a Colytra with an attached Aerobatic Elytra will result in your player model
+> wearing both vanilla elytra wings and Aerobatic Elytra wings, although you may consider this a feature if you want.
 
 ## [Distant Horizons](https://www.curseforge.com/minecraft/mc-mods/distant-horizons)
-While Aerobatic Elytra doesn't add any special feature to be compatible with Distant Horizons, it is listed in this page because your flight experience will be **significantly** better if you use Distant Horizons. Seriously, just install this marvel. The only reason not to use this mod is if you use shaders, and you may want to reconsider using shaders after trying it.
+While Aerobatic Elytra doesn't add any special feature to be compatible with Distant Horizons, it is listed in this page because your flight experience will be **significantly** better if you use Distant Horizons. Seriously, give this amazing mod a try.
+Unfortunately, it's not compatible with shaders, but you may start wanting to reconsider using shaders after trying it.
