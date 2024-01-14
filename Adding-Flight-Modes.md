@@ -4,12 +4,14 @@ If you don't have experience writing Forge mods, you may also want to learn how 
 It is possible to add additional flight modes to the Aerobatic Elytra by compiling a mod against this one.
 Unfortunately, there's no separate API artifact you can compile against.
 
-The [Aerobatic Elytra Jetpack](https://github.com/endorh/aerobatic-elytra-jetpack) mod is an open source example mod showcasing how you may add more flight modes to the Aerobatic Elytra.
-It provides a jetpack and hover modes, as well as a dashing feature that can be used to avoid attacks or quickly moving around, especially in hover mode.
+> [!TIP]
+> The [Aerobatic Elytra Jetpack](https://github.com/endorh/aerobatic-elytra-jetpack) mod is an open source example mod showcasing how you may add more flight modes to the Aerobatic Elytra.
+> It provides a jetpack and hover modes, as well as a dashing feature that can be used to avoid attacks or quickly moving around, especially in hover mode.
 
 If you're interested in changing how one of the existing modes work, you may [create a pull request](https://docs.github.com/en/pull-requests), either to this repository or the [Aerobatic Elytra Jetpack](https://github.com/endorh/aerobatic-elytra-jetpack) repository.
 
-Pull requests suggesting new modes for this mod will most likely be rejected, but the Aerobatic Elytra Jetpack mod is probably more open to new flight modes, as it's already the mod I use to add broken OP features (jetpack and dashes are always broken, hover mode is basically creative flight, if not better). However, they should loosely fit into the Jetpack theme.
+> [!NOTE]
+> Pull requests suggesting new modes for this mod will most likely be rejected, but the Aerobatic Elytra Jetpack mod is probably more open to new flight modes, as it's already the mod I use to add broken OP features (jetpack and dashes are always broken, hover mode is basically creative flight, if not better). However, they should loosely fit into the Jetpack theme.
 
 ## Compiling against Aerobatic Elytra
 To compile against Aerobatic Elytra, you'll need to add its maven repository and its artifact as dependency to your build script.
@@ -74,7 +76,7 @@ dependencies {
 </details>
 
 
-However, you may also want to add as dependencies [Flight Core](https://github.com/endorh/flight-core), [Simple Config](https://github.com/endorh/simple-config) and [LazuLib](https://github.com/endorh/lazulib).
+However, you may also want to add as dependencies [Flight Core](https://github.com/endorh/flight-core) (only before 1.20), [Simple Config](https://github.com/endorh/simple-config) and [LazuLib](https://github.com/endorh/lazulib).
 The first is a core mod providing some events Forge currently lacks, useful for changing the way players move. Simple Config makes creating config menus easier, and LazuLib can help you write the packet classes for movement sync with the server and other players, using its `DistributedPlayerPacket` base class, as well as other math & common utils.
 
 <details><summary>Groovy Gradle</summary>
@@ -175,9 +177,10 @@ dependencies {
 ## Registering a Flight Mode
 Aerobatic Elytra Flight Modes have their own [registry](https://docs.minecraftforge.net/en/1.19.x/concepts/registries/). To create your own, you must implement the `IFlightMode` interface and register your modes using a `RegisterEvent` with the `AerobaticElytraRegistries.FLIGHT_MODE_REGISTRY_KEY` key.
 
-You can see how the [Aerobatic Elytra Jetpack](https://github.com/endorh/aerobatic-elytra-jetpack/blob/1.19/src/main/java/endorh/aerobaticelytra/jetpack/common/flight/JetpackFlightModes.java) does it. You may check the same file in other branches to find out how the registering process changes in different Minecraft versions.
-
-The Aerobatic Elytra mod also [registers its own flight mods](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/java/endorh/aerobaticelytra/common/flight/mode/FlightModes.java) using the same process, and may be used as inspiration as well.
+> [!TIP]
+> You can see how the [Aerobatic Elytra Jetpack](https://github.com/endorh/aerobatic-elytra-jetpack/blob/1.20/src/main/java/endorh/aerobaticelytra/jetpack/common/flight/JetpackFlightModes.java) does it. You may check the same file in other branches to find out how the registering process changes in different Minecraft versions.
+> 
+> The Aerobatic Elytra mod also [registers its own flight mods](https://github.com/endorh/aerobatic-elytra/blob/1.20/src/main/java/endorh/aerobaticelytra/common/flight/mode/FlightModes.java) using the same process, and may be used as inspiration as well.
 
 ## Extra Stuff
 Once you've added your flight mode, it's time to actually implement it, by implementing the methods from the `IFlightMode` interface.
@@ -190,5 +193,5 @@ to animate how the wings move in your flight mode
 - Adding sounds to your flight mode
 - [Adding a configuration menu](https://github.com/endorh/aerobatic-elytra/blob/1.19/src/main/java/endorh/aerobaticelytra/common/config/Config.java) for users to tweak your flight mode, using the [Simple Config](https://github.com/endorh/simple-config) API
 
-> **Note**:
+> [!IMPORTANT]
 > When (or if) this mode is ported to Fabric, major breaking changes will be made to the whole mod.
