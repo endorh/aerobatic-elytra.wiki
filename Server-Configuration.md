@@ -3,8 +3,8 @@ The Aerobatic Elytra mod uses [Simple Config](https://www.curseforge.com/minecra
 The server settings (only editable for authorized players (operators by default, see the [Simple Config wiki](https://github.com/endorh/simple-config/wiki/Config-Menus#navigation-toolbar))) include the following settings:
 
 ## Item Properties
-- Durability (of the Aerobatic Elytra item, which is used while flying, just like the vanilla Elytra)
-- Unbreakable, in case you want the Aerobatic Elytra to not lose durability, only limiting its usage with fuel consumption
+- **Durability** (of the Aerobatic Elytra item, which is used while flying, just like the vanilla Elytra)
+- **Unbreakable**, in case you want the Aerobatic Elytra to not lose durability, only limiting its usage with fuel consumption
 
 ## Aerobatic Flight
 ### Tilt
