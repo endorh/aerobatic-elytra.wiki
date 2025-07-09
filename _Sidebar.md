@@ -16,3 +16,4 @@
 * **[[Compatibility]]**
 * **[[Extension]]**
   * **[[Adding Flight Modes]]**
+* **[[FAQ|Frequently Asked Questions]]**
